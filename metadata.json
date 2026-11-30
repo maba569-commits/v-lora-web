@@ -1,0 +1,6 @@
+{
+  "name": "VÉLORA — The Art of Hair Styling",
+  "description": "Botiga online de luxe especialitzada en eines elèctriques i accessoris professionals per al pentinat i cura del cabell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
